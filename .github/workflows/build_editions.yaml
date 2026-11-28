@@ -25,7 +25,7 @@ jobs:
         ##### EDIT ME #####
         EDITION: [cinnamon]
         KERNEL: [linux618]
-        BRANCH: [stable]
+        BRANCH: [testing]
         SCOPE: [minimal,full]
         ###################
     steps:
@@ -38,7 +38,7 @@ jobs:
           edition: ${{ matrix.edition }}
           branch: ${{ matrix.branch }}
           scope: ${{ matrix.scope }}
-          version: "27.0"
+          version: "27.1"
           kernel: ${{ matrix.kernel }}
           code-name: "Caldonia"
           build-mirror: "https://mirrors.manjaro.org/repo"

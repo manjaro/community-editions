@@ -25,7 +25,7 @@ jobs:
         ##### EDIT ME #####
         EDITION: [cinnamon]
         KERNEL: [linux618]
-        BRANCH: [testing]
+        BRANCH: [stable]
         SCOPE: [minimal,full]
         ###################
     steps:

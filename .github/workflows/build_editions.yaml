@@ -24,7 +24,7 @@ jobs:
       matrix:
         ##### EDIT ME #####
         EDITION: [cinnamon]
-        KERNEL: [linux618]
+        KERNEL: [linux73, linux618]
         BRANCH: [stable]
         SCOPE: [minimal,full]
         ###################
